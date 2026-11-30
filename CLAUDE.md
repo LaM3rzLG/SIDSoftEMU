@@ -3,8 +3,9 @@
 Rövid, minden munkamenet elején betöltődik. Érdemi változás után frissítsd röviden.
 **Git: https://github.com/LaM3rzLG/SIDSoftEMU (NYILVÁNOS 2026-11-04 óta - ne kerüljön bele jelszó, ROM-kép).**
 **A felhasználó NEM gitel: a pull/commit/push mindig a Claude dolga, a felhasználót soha ne kérd git-parancsra.**
-**KÉT GÉP, KÖZÖS MUNKATERÜLET:** Windows 11 (WinTVC) és Mac (ep128emu); részletek a **tvc-trse** skill
+**KÉT GÉP, KÖZÖS MUNKATERÜLET:** Windows 11 és Mac; részletek a **tvc-trse** skill
 "Two machines, one shared workspace" részében.
+**EMULÁTOR = freeTVC MINDENHOL, mindkét gépen (a felhasználó döntése)**; parancsok: **tvc-trse** skill, `references/freetvc-testing.md`. A lenti ep128emu-említések régi tesztek.
 **Skillek: KÖZÖS, egy példány: `TVC_Kozos/skills`** (https://github.com/LaM3rzLG/TVC_Skills). A `.claude/skills/` mappában
 csak linkek vannak (gitignore; bekötés: Mac `bash ../TVC_Kozos/skills/bekot.sh .`, Windows `bekot.ps1` junctionnel).
 Mindig töltsd be: **tvc-trse** (Macen + **tvc-trse-mac**); PC-s eszközök: **tvc-utils**.

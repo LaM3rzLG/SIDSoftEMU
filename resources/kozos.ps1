@@ -28,7 +28,10 @@ if ($Mac) {
 } else {
   $TrseExe   = 'C:\TVC\TRSE_Nightly\trse.exe'
   $DskSablon = 'C:\TVC\Cas\2025\Lemmings\Lemmings.dsk'
-  $WinTvcExe = 'C:\TVC\Emu\WinTVCx64.exe'   # a build.ps1 inditja; a hbf.rom az exe mappajaban van -> a HBF automatikusan csatolodik
+  # teszt-emulator: freeTVC (2026-11-07 ota MINDEN projektben); a legujabb kesz csomag a release mappabol, a build.ps1 inditja
+  $FreeTvcExe = Get-ChildItem 'C:\TVC\FreeTVC\release' -Directory -Filter 'freeTVC-*-windows-x64' -ErrorAction SilentlyContinue |
+    Sort-Object { [version](($_.Name -split '-')[1]) } -Descending | ForEach-Object { Join-Path $_.FullName 'freetvc.exe' } |
+    Where-Object { Test-Path $_ } | Select-Object -First 1
   $Bongeszo  = @('C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe',
                  'C:\Program Files\Microsoft\Edge\Application\msedge.exe') | Where-Object { Test-Path $_ } | Select-Object -First 1
 }
